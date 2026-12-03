@@ -21,9 +21,9 @@ V = N mod 3 = 4115 mod 3 = 2
 Windows PowerShell:
 
 ```powershell
-.\gradlew.bat clean build
-.\gradlew.bat run
-.\gradlew.bat test
+java -cp gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain clean build
+java -cp gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain run
+java -cp gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain test
 ```
 
 Linux або macOS:
@@ -35,7 +35,7 @@ chmod +x gradlew
 ./gradlew test
 ```
 
-`build` компілює обидві мови, запускає JUnit, перевіряє major version усіх основних `.class` і створює ZIP/TAR дистрибутив із залежностями. `build/distributions/lab5-product-catalog-1.0.0.zip` можна розпакувати й запустити через `bin/lab5-product-catalog.bat` або `bin/lab5-product-catalog`. Звичайний JAR у `build/libs` містить код проєкту; для запуску потрібні також залежності з дистрибутива.
+`build` компілює обидві мови, запускає JUnit, перевіряє major version усіх основних `.class` і створює ZIP/TAR дистрибутив із залежностями. Розпакуйте `build/distributions/lab5-product-catalog-1.0.0.zip` і з розпакованої папки виконайте `java -cp "lib/*" ua.kpi.comsys.java.HybridApp`. На Linux або macOS також доступний `bin/lab5-product-catalog`. Звичайний JAR у `build/libs` містить код проєкту, а залежності входять до дистрибутива.
 
 ## Контракти даних
 
@@ -123,7 +123,7 @@ HTML-звіт тестів: `build/reports/tests/test/index.html`. XML: `build/t
 `verifyBytecode`, включений у `build`, перевіряє **major version 69** усіх Java та Kotlin `.class`. Додатково перевірте ABI через JDK `javap`:
 
 ```powershell
-.\gradlew.bat verifyBytecode
+java -cp gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain verifyBytecode
 javap -v build/classes/kotlin/main/ua/kpi/comsys/polyglot/kotlin/ProductCatalogOptimizer.class | Select-String 'major version'
 javap -classpath 'build/classes/kotlin/main;build/classes/java/main' -public ua.kpi.comsys.polyglot.kotlin.ProductCatalogOptimizer
 ```
@@ -151,7 +151,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify-null-safety.p
 lab5-product-catalog/
   build.gradle.kts
   settings.gradle.kts
-  gradlew, gradlew.bat
+  gradlew
   gradle/libs.versions.toml
   gradle/wrapper/
   src/main/java/ua/kpi/comsys/polyglot/java/    records, repository, package-info

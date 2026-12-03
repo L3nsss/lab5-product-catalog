@@ -1,5 +1,6 @@
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import java.io.DataInputStream
+import java.nio.file.Files
 
 plugins {
     java
@@ -38,6 +39,18 @@ dependencies {
 application {
     mainClass.set("ua.kpi.comsys.java.HybridApp")
     applicationDefaultJvmArgs = listOf("-Dfile.encoding=UTF-8")
+}
+
+tasks.startScripts {
+    doLast {
+        Files.deleteIfExists(windowsScript.toPath())
+    }
+}
+
+distributions {
+    main {
+        contents { exclude("**/*.bat") }
+    }
 }
 
 tasks.test {

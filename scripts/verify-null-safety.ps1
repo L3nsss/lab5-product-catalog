@@ -4,7 +4,7 @@ $ErrorActionPreference = 'Stop'
 $taskProjectRoot = (Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '..')).Path
 $taskProbeRoot = Join-Path $taskProjectRoot ('build\null-safety-probe-' + [guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory -Path $taskProbeRoot -Force | Out-Null
-foreach ($taskName in @('build.gradle.kts', 'settings.gradle.kts', 'gradlew', 'gradlew.bat', 'gradle')) {
+foreach ($taskName in @('build.gradle.kts', 'settings.gradle.kts', 'gradle')) {
     Copy-Item -LiteralPath (Join-Path $taskProjectRoot $taskName) -Destination $taskProbeRoot -Recurse
 }
 New-Item -ItemType Directory -Path (Join-Path $taskProbeRoot 'src') | Out-Null
@@ -20,7 +20,8 @@ if (-not $taskOriginal.Contains($taskNeedle)) {
 $taskPreviousPreference = $ErrorActionPreference
 $ErrorActionPreference = 'Continue'
 try {
-    $taskLog = @(& (Join-Path $taskProjectRoot 'gradlew.bat') -p $taskProbeRoot compileKotlin --console=plain 2>&1 | ForEach-Object { $_.ToString() })
+    $taskWrapperJar = Join-Path $taskProbeRoot 'gradle\wrapper\gradle-wrapper.jar'
+    $taskLog = @(& java -classpath $taskWrapperJar org.gradle.wrapper.GradleWrapperMain -p $taskProbeRoot compileKotlin --console=plain 2>&1 | ForEach-Object { $_.ToString() })
     $taskExit = $LASTEXITCODE
 } finally {
     $ErrorActionPreference = $taskPreviousPreference
