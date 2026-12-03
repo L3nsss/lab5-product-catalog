@@ -1,0 +1,31 @@
+Null-safety negative compilation check
+Mutation: removed ?: defaultPrice from the isolated Kotlin service copy.
+Compiler exit code: 1
+Expected nullable/non-null type mismatch detected: True
+Original project source files were preserved.
+
+> Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+
+> Task :compileKotlin FAILED
+e: file:///C:/Users/Влад/Documents/ChatGPT/Java/lab5-product-catalog/build/null-safety-probe-dc585fb2956347c887865b359cc2c8ab/src/main/kotlin/ua/kpi/comsys/polyglot/kotlin/ProductCatalogOptimizer.kt:48:38 Initializer type mismatch: expected 'List<BigDecimal>', actual 'List<BigDecimal?>'.
+
+[Incubating] Problems report is available at: file:///C:/Users/%D0%92%D0%BB%D0%B0%D0%B4/Documents/ChatGPT/Java/lab5-product-catalog/build/null-safety-probe-dc585fb2956347c887865b359cc2c8ab/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileKotlin' (registered by plugin 'org.jetbrains.kotlin.jvm').
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+   > Kotlin compiler: INITIALIZER_TYPE_MISMATCH
+       Kotlin compiler error
+         Initializer type mismatch: expected 'List<BigDecimal>', actual 'List<BigDecimal?>'.
+         Location: C:/Users/Влад/Documents/ChatGPT/Java/lab5-product-catalog/build/null-safety-probe-dc585fb2956347c887865b359cc2c8ab/src/main/kotlin/ua/kpi/comsys/polyglot/kotlin/ProductCatalogOptimizer.kt line 48
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 1s
+1 actionable task: 1 executed

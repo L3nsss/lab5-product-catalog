@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ua.kpi.comsys.polyglot.KotlinServiceTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-01T13:10:20.528Z" hostname="KUROSAKI" time="0.031">
+  <properties/>
+  <testcase name="suspend API rejects negative fallback even for empty input()" classname="ua.kpi.comsys.polyglot.KotlinServiceTest" time="0.007"/>
+  <testcase name="suspend API accepts Java record and retains requested category()" classname="ua.kpi.comsys.polyglot.KotlinServiceTest" time="0.005"/>
+  <testcase name="cancelling caller interrupts work started through direct suspend API()" classname="ua.kpi.comsys.polyglot.KotlinServiceTest" time="0.012"/>
+  <testcase name="closing service interrupts work started through direct suspend API()" classname="ua.kpi.comsys.polyglot.KotlinServiceTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

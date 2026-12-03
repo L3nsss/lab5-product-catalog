@@ -1,0 +1,91 @@
+> Task :clean
+> Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :processResources NO-SOURCE
+> Task :processTestResources NO-SOURCE
+> Task :compileKotlin
+> Task :compileJava
+> Task :classes
+> Task :jar
+> Task :startScripts
+> Task :distTar
+> Task :distZip
+> Task :assemble
+
+> Task :verifyBytecode
+classes\java\main\ua\kpi\comsys\java\HybridApp.class: major version: 69
+classes\java\main\ua\kpi\comsys\polyglot\java\JavaProductRepository.class: major version: 69
+classes\java\main\ua\kpi\comsys\polyglot\java\PricingSummary.class: major version: 69
+classes\java\main\ua\kpi\comsys\polyglot\java\ProductBatchQuery.class: major version: 69
+classes\java\main\ua\kpi\comsys\polyglot\java\package-info.class: major version: 69
+classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\ProductCatalogOptimizer$Companion.class: major version: 69
+classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\ProductCatalogOptimizer$calculateBatchValue$2$batch$1$2.class: major version: 69
+classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\ProductCatalogOptimizer$calculateBatchValue$2.class: major version: 69
+classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\ProductCatalogOptimizer$calculateBatchValueAsync$2$2.class: major version: 69
+classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\ProductCatalogOptimizer$processBatch$2$prices$1$1.class: major version: 69
+classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\ProductCatalogOptimizer$processBatch$2.class: major version: 69
+classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\ProductCatalogOptimizer.class: major version: 69
+classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\RepositoryExtensionsKt.class: major version: 69
+
+> Task :run
+=== Java 25 - Kotlin Polyglot Interop Application ===
+Extension Result: << STORE: KPI-COMSYS-MAIN >>
+Processed result: PricingSummary[processedCount=4, totalCatalogValue=4608.40, categories=[ALL]]
+Parallel duration: 390 ms
+Custom fallback: PricingSummary[processedCount=4, totalCatalogValue=4623.40, categories=[ALL]]
+Static facade: PricingSummary[processedCount=1, totalCatalogValue=10, categories=[ALL]]
+Validation: Default price must be nonnegative
+
+> Task :compileTestKotlin
+> Task :compileTestJava
+> Task :testClasses
+
+> Task :test
+
+JavaInteropTest > generatedAbiContainsStaticOverloadAndThrowsDeclaration() PASSED
+
+JavaInteropTest > zeroIsAnAllowedFallbackPrice() PASSED
+
+JavaInteropTest > customFallbackPreservesDecimalPrecisionAndRepeatedIds() PASSED
+
+JavaInteropTest > negativeFallbackIsRejectedBeforeAnyLookup() PASSED
+
+JavaInteropTest > pricesAreFetchedConcurrentlyOnVirtualThreads() PASSED
+
+JavaInteropTest > emptyBatchHasZeroCountAndValue() PASSED
+
+JavaInteropTest > javaCanCallDefaultOverloadAndMissingPricesUseTen() PASSED
+
+JavaInteropTest > closeCancelsWorkAndRejectsNewRequests() PASSED
+
+JavaInteropTest > futureCancellationInterruptsBlockingLookup() PASSED
+
+JavaInteropTest > oneFailedBatchDoesNotPreventLaterIndependentBatch() PASSED
+
+JavaInteropTest > javaCanCallStaticFacadeWithoutCompanionAndWithDefaultPrice() PASSED
+
+JavaInteropTest > repositoryFailureIsDeliveredThroughCompletableFuture() PASSED
+
+JavaInteropTest > actualJavaRepositoryReturnsKnownPriceAndNullForUnknownId() PASSED
+
+RecordContractsTest > queryRejectsMissingListCategoryAndNullIds() PASSED
+
+RecordContractsTest > summaryRejectsInvalidCountValueAndCategories() PASSED
+
+RecordContractsTest > queryRetainsItsOriginalIdsWhenCallerChangesInput() PASSED
+
+RecordContractsTest > summaryRetainsItsOriginalCategoriesWhenCallerChangesInput() PASSED
+
+KotlinServiceTest > suspend API rejects negative fallback even for empty input() PASSED
+
+KotlinServiceTest > suspend API accepts Java record and retains requested category() PASSED
+
+KotlinServiceTest > cancelling caller interrupts work started through direct suspend API() PASSED
+
+KotlinServiceTest > closing service interrupts work started through direct suspend API() PASSED
+
+> Task :check
+> Task :build
+
+BUILD SUCCESSFUL in 7s
+12 actionable tasks: 12 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.7.0/userguide/configuration_cache_enabling.html

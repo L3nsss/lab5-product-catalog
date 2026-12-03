@@ -1,0 +1,22 @@
+Compiled from "ProductCatalogOptimizer.kt"
+public final class ua.kpi.comsys.polyglot.kotlin.ProductCatalogOptimizer implements java.lang.AutoCloseable {
+  public static final ua.kpi.comsys.polyglot.kotlin.ProductCatalogOptimizer$Companion Companion;
+  public ua.kpi.comsys.polyglot.kotlin.ProductCatalogOptimizer(ua.kpi.comsys.polyglot.java.JavaProductRepository);
+  public final java.lang.Object calculateBatchValue(ua.kpi.comsys.polyglot.java.ProductBatchQuery, java.math.BigDecimal, kotlin.coroutines.Continuation<? super ua.kpi.comsys.polyglot.java.PricingSummary>);
+  public final java.util.concurrent.CompletableFuture<ua.kpi.comsys.polyglot.java.PricingSummary> calculateBatchValueAsync(java.util.List<java.lang.Long>, java.math.BigDecimal) throws java.lang.IllegalArgumentException;
+  public static java.util.concurrent.CompletableFuture calculateBatchValueAsync$default(ua.kpi.comsys.polyglot.kotlin.ProductCatalogOptimizer, java.util.List, java.math.BigDecimal, int, java.lang.Object) throws java.lang.IllegalArgumentException;
+  public void close();
+  public final java.util.concurrent.CompletableFuture<ua.kpi.comsys.polyglot.java.PricingSummary> calculateBatchValueAsync(java.util.List<java.lang.Long>) throws java.lang.IllegalArgumentException;
+  public static final java.util.concurrent.CompletableFuture<ua.kpi.comsys.polyglot.java.PricingSummary> calculateBatchValueAsync(ua.kpi.comsys.polyglot.java.JavaProductRepository, java.util.List<java.lang.Long>, java.math.BigDecimal) throws java.lang.IllegalArgumentException;
+  public static final java.util.concurrent.CompletableFuture<ua.kpi.comsys.polyglot.java.PricingSummary> calculateBatchValueAsync(ua.kpi.comsys.polyglot.java.JavaProductRepository, java.util.List<java.lang.Long>) throws java.lang.IllegalArgumentException;
+  public static final java.lang.Object access$getLifecycleLock$p(ua.kpi.comsys.polyglot.kotlin.ProductCatalogOptimizer);
+  public static final boolean access$getClosed$p(ua.kpi.comsys.polyglot.kotlin.ProductCatalogOptimizer);
+  public static final kotlinx.coroutines.CoroutineScope access$getScope$p(ua.kpi.comsys.polyglot.kotlin.ProductCatalogOptimizer);
+  public static final java.lang.Object access$processBatch(ua.kpi.comsys.polyglot.kotlin.ProductCatalogOptimizer, ua.kpi.comsys.polyglot.java.ProductBatchQuery, java.math.BigDecimal, kotlin.coroutines.Continuation);
+  public static final kotlinx.coroutines.ExecutorCoroutineDispatcher access$getLoomDispatcher$p(ua.kpi.comsys.polyglot.kotlin.ProductCatalogOptimizer);
+  public static final ua.kpi.comsys.polyglot.java.JavaProductRepository access$getRepository$p(ua.kpi.comsys.polyglot.kotlin.ProductCatalogOptimizer);
+}
+Compiled from "RepositoryExtensions.kt"
+public final class ua.kpi.comsys.polyglot.kotlin.RepositoryExtensionsKt {
+  public static final java.lang.String storeHeader(ua.kpi.comsys.polyglot.java.JavaProductRepository);
+}

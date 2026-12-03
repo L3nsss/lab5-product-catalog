@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ua.kpi.comsys.polyglot.JavaInteropTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-01T13:10:19.867Z" hostname="KUROSAKI" time="0.651">
+  <properties/>
+  <testcase name="generatedAbiContainsStaticOverloadAndThrowsDeclaration()" classname="ua.kpi.comsys.polyglot.JavaInteropTest" time="0.041"/>
+  <testcase name="zeroIsAnAllowedFallbackPrice()" classname="ua.kpi.comsys.polyglot.JavaInteropTest" time="0.115"/>
+  <testcase name="customFallbackPreservesDecimalPrecisionAndRepeatedIds()" classname="ua.kpi.comsys.polyglot.JavaInteropTest" time="0.002"/>
+  <testcase name="negativeFallbackIsRejectedBeforeAnyLookup()" classname="ua.kpi.comsys.polyglot.JavaInteropTest" time="0.003"/>
+  <testcase name="pricesAreFetchedConcurrentlyOnVirtualThreads()" classname="ua.kpi.comsys.polyglot.JavaInteropTest" time="0.004"/>
+  <testcase name="emptyBatchHasZeroCountAndValue()" classname="ua.kpi.comsys.polyglot.JavaInteropTest" time="0.002"/>
+  <testcase name="javaCanCallDefaultOverloadAndMissingPricesUseTen()" classname="ua.kpi.comsys.polyglot.JavaInteropTest" time="0.002"/>
+  <testcase name="closeCancelsWorkAndRejectsNewRequests()" classname="ua.kpi.comsys.polyglot.JavaInteropTest" time="0.045"/>
+  <testcase name="futureCancellationInterruptsBlockingLookup()" classname="ua.kpi.comsys.polyglot.JavaInteropTest" time="0.002"/>
+  <testcase name="oneFailedBatchDoesNotPreventLaterIndependentBatch()" classname="ua.kpi.comsys.polyglot.JavaInteropTest" time="0.004"/>
+  <testcase name="javaCanCallStaticFacadeWithoutCompanionAndWithDefaultPrice()" classname="ua.kpi.comsys.polyglot.JavaInteropTest" time="0.003"/>
+  <testcase name="repositoryFailureIsDeliveredThroughCompletableFuture()" classname="ua.kpi.comsys.polyglot.JavaInteropTest" time="0.003"/>
+  <testcase name="actualJavaRepositoryReturnsKnownPriceAndNullForUnknownId()" classname="ua.kpi.comsys.polyglot.JavaInteropTest" time="0.388"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

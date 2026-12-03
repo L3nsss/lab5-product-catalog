@@ -1,0 +1,26 @@
+Class: build\classes\java\main\ua\kpi\comsys\java\HybridApp.class
+  major version: 69
+Class: build\classes\java\main\ua\kpi\comsys\polyglot\java\JavaProductRepository.class
+  major version: 69
+Class: build\classes\java\main\ua\kpi\comsys\polyglot\java\package-info.class
+  major version: 69
+Class: build\classes\java\main\ua\kpi\comsys\polyglot\java\PricingSummary.class
+  major version: 69
+Class: build\classes\java\main\ua\kpi\comsys\polyglot\java\ProductBatchQuery.class
+  major version: 69
+Class: build\classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\ProductCatalogOptimizer.class
+  major version: 69
+Class: build\classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\ProductCatalogOptimizer$calculateBatchValue$2.class
+  major version: 69
+Class: build\classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\ProductCatalogOptimizer$calculateBatchValue$2$batch$1$2.class
+  major version: 69
+Class: build\classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\ProductCatalogOptimizer$calculateBatchValueAsync$2$2.class
+  major version: 69
+Class: build\classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\ProductCatalogOptimizer$Companion.class
+  major version: 69
+Class: build\classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\ProductCatalogOptimizer$processBatch$2.class
+  major version: 69
+Class: build\classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\ProductCatalogOptimizer$processBatch$2$prices$1$1.class
+  major version: 69
+Class: build\classes\kotlin\main\ua\kpi\comsys\polyglot\kotlin\RepositoryExtensionsKt.class
+  major version: 69

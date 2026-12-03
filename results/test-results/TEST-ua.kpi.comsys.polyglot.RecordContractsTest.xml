@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ua.kpi.comsys.polyglot.RecordContractsTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-01T13:10:20.520Z" hostname="KUROSAKI" time="0.008">
+  <properties/>
+  <testcase name="queryRejectsMissingListCategoryAndNullIds()" classname="ua.kpi.comsys.polyglot.RecordContractsTest" time="0.003"/>
+  <testcase name="summaryRejectsInvalidCountValueAndCategories()" classname="ua.kpi.comsys.polyglot.RecordContractsTest" time="0.001"/>
+  <testcase name="queryRetainsItsOriginalIdsWhenCallerChangesInput()" classname="ua.kpi.comsys.polyglot.RecordContractsTest" time="0.001"/>
+  <testcase name="summaryRetainsItsOriginalCategoriesWhenCallerChangesInput()" classname="ua.kpi.comsys.polyglot.RecordContractsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
